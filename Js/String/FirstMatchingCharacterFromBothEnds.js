@@ -2,7 +2,7 @@
  * @param {string} s
  * @return {number}
  */
-var firstMatchingIndex = function (s) {
+const firstMatchingIndex = (s) => {
   const n = s.length;
 
   for (let i = 0; i < n; i++) {
