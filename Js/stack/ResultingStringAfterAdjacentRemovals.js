@@ -13,8 +13,7 @@ const isConsecutive = (a, b) => {
   return diff === 1 || diff === 25;
 };
 
-var resultingString = function (s) {
- 
+var resultingString = (s) => {
   const stack = [];
 
   for (const char of s) {
@@ -29,4 +28,3 @@ var resultingString = function (s) {
 };
 
 console.log(resultingString("adcb")); // ""
-
